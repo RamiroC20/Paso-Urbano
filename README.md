@@ -1,6 +1,6 @@
-# Estación Verde
+# Paso Urbano
 
-Proyecto de Aplicaciones Web I de Ramiro Esteban Cardona. La tienda está dedicada a plantas e insumos de jardinería.
+Proyecto de Aplicaciones Web I de Ramiro Esteban Cardona. La tienda está dedicada al calzado.
 
 ## Tecnologías
 

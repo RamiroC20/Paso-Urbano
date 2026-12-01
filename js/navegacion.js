@@ -1,11 +1,11 @@
 const raiz = new URL('../', import.meta.url);
 const enlaces = [
   ['index.html', 'Inicio'],
-  ['pages/plantas.html', 'Plantas'],
-  ['pages/macetas.html', 'Macetas'],
-  ['pages/sustratos.html', 'Sustratos'],
-  ['pages/herramientas.html', 'Herramientas'],
-  ['pages/riego.html', 'Riego'],
+  ['pages/zapatillas.html', 'Zapatillas urbanas'],
+  ['pages/zapatos.html', 'Zapatos'],
+  ['pages/botas.html', 'Botas'],
+  ['pages/sandalias.html', 'Sandalias'],
+  ['pages/deportivos.html', 'Calzado deportivo'],
 ];
 const inicio = new URL('index.html', raiz);
 
@@ -16,7 +16,7 @@ nav.setAttribute('aria-label', 'Navegación principal');
 const marca = document.createElement('a');
 marca.className = 'marca';
 marca.href = inicio.href;
-marca.textContent = 'Estación Verde';
+marca.textContent = 'Paso Urbano';
 nav.append(marca);
 
 const lista = document.createElement('ul');
@@ -38,5 +38,5 @@ document.querySelector('#encabezado').append(nav);
 
 const pie = document.createElement('div');
 pie.className = 'container contenido-pie';
-pie.textContent = 'Estación Verde · Proyecto de Aplicaciones Web I';
+pie.textContent = 'Paso Urbano · Proyecto de Aplicaciones Web I';
 document.querySelector('#pie').append(pie);
