@@ -12,4 +12,4 @@ Desde la raíz del proyecto, ejecutá `python -m http.server 8000` y abrí `http
 
 ## Estado
 
-La portada y las cinco páginas de categoría comparten la navegación y el pie de página. El enlace al sitio publicado se incorporará al completar el despliegue.
+La portada y las cinco páginas de categoría comparten la navegación y el pie de página. El catálogo incluye 20 productos ficticios que se cargan desde `data/productos.json` mediante `fetch`. Las fotos son generadas para este proyecto. El carrito y el enlace al sitio publicado se incorporarán en las próximas fases.

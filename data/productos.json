@@ -1,0 +1,262 @@
+[
+  {
+    "id": "zapatillas-1",
+    "categoria": "zapatillas",
+    "nombre": "Blanca clásica",
+    "descripcion": "Zapatilla blanca de cuero sintético con suela baja.",
+    "precio": 58900,
+    "imagen": {
+      "archivo": "assets/img/calzado.png",
+      "columna": 0,
+      "fila": 0,
+      "alt": "Zapatilla blanca de cuero sintético con suela baja"
+    }
+  },
+  {
+    "id": "zapatillas-2",
+    "categoria": "zapatillas",
+    "nombre": "Gamuza arena",
+    "descripcion": "Zapatilla beige de gamuza con cordones a tono.",
+    "precio": 64900,
+    "imagen": {
+      "archivo": "assets/img/calzado.png",
+      "columna": 0,
+      "fila": 1,
+      "alt": "Zapatilla beige de gamuza con cordones a tono"
+    }
+  },
+  {
+    "id": "zapatillas-3",
+    "categoria": "zapatillas",
+    "nombre": "Lona negra",
+    "descripcion": "Zapatilla negra de lona liviana con suela de goma.",
+    "precio": 45900,
+    "imagen": {
+      "archivo": "assets/img/calzado.png",
+      "columna": 0,
+      "fila": 2,
+      "alt": "Zapatilla negra de lona liviana con suela de goma"
+    }
+  },
+  {
+    "id": "zapatillas-4",
+    "categoria": "zapatillas",
+    "nombre": "Botita bordó",
+    "descripcion": "Zapatilla de caña alta color bordó.",
+    "precio": 69900,
+    "imagen": {
+      "archivo": "assets/img/calzado.png",
+      "columna": 0,
+      "fila": 3,
+      "alt": "Zapatilla de caña alta color bordó"
+    }
+  },
+  {
+    "id": "zapatos-1",
+    "categoria": "zapatos",
+    "nombre": "Oxford negro",
+    "descripcion": "Zapato negro con cordones y puntera lisa.",
+    "precio": 81900,
+    "imagen": {
+      "archivo": "assets/img/calzado.png",
+      "columna": 1,
+      "fila": 0,
+      "alt": "Zapato negro con cordones y puntera lisa"
+    }
+  },
+  {
+    "id": "zapatos-2",
+    "categoria": "zapatos",
+    "nombre": "Mocasín castaño",
+    "descripcion": "Mocasín marrón de terminación mate.",
+    "precio": 74900,
+    "imagen": {
+      "archivo": "assets/img/calzado.png",
+      "columna": 1,
+      "fila": 1,
+      "alt": "Mocasín marrón de terminación mate"
+    }
+  },
+  {
+    "id": "zapatos-3",
+    "categoria": "zapatos",
+    "nombre": "Derby suela",
+    "descripcion": "Zapato color suela con cordones y costuras visibles.",
+    "precio": 85900,
+    "imagen": {
+      "archivo": "assets/img/calzado.png",
+      "columna": 1,
+      "fila": 2,
+      "alt": "Zapato color suela con cordones y costuras visibles"
+    }
+  },
+  {
+    "id": "zapatos-4",
+    "categoria": "zapatos",
+    "nombre": "Mocasín negro",
+    "descripcion": "Mocasín negro de punta redondeada.",
+    "precio": 76900,
+    "imagen": {
+      "archivo": "assets/img/calzado.png",
+      "columna": 1,
+      "fila": 3,
+      "alt": "Mocasín negro de punta redondeada"
+    }
+  },
+  {
+    "id": "botas-1",
+    "categoria": "botas",
+    "nombre": "Chelsea chocolate",
+    "descripcion": "Bota marrón al tobillo con elástico lateral.",
+    "precio": 92900,
+    "imagen": {
+      "archivo": "assets/img/calzado.png",
+      "columna": 2,
+      "fila": 0,
+      "alt": "Bota marrón al tobillo con elástico lateral"
+    }
+  },
+  {
+    "id": "botas-2",
+    "categoria": "botas",
+    "nombre": "Borcego negro",
+    "descripcion": "Borcego negro con cordones y suela dentada.",
+    "precio": 98900,
+    "imagen": {
+      "archivo": "assets/img/calzado.png",
+      "columna": 2,
+      "fila": 1,
+      "alt": "Borcego negro con cordones y suela dentada"
+    }
+  },
+  {
+    "id": "botas-3",
+    "categoria": "botas",
+    "nombre": "Bota de trabajo arena",
+    "descripcion": "Bota color arena con cuello acolchado.",
+    "precio": 109900,
+    "imagen": {
+      "archivo": "assets/img/calzado.png",
+      "columna": 2,
+      "fila": 2,
+      "alt": "Bota color arena con cuello acolchado"
+    }
+  },
+  {
+    "id": "botas-4",
+    "categoria": "botas",
+    "nombre": "Bota de lluvia gris",
+    "descripcion": "Bota gris de goma con caña alta.",
+    "precio": 59900,
+    "imagen": {
+      "archivo": "assets/img/calzado.png",
+      "columna": 2,
+      "fila": 3,
+      "alt": "Bota gris de goma con caña alta"
+    }
+  },
+  {
+    "id": "sandalias-1",
+    "categoria": "sandalias",
+    "nombre": "Doble tira avellana",
+    "descripcion": "Sandalia color avellana de dos tiras anchas.",
+    "precio": 42900,
+    "imagen": {
+      "archivo": "assets/img/calzado.png",
+      "columna": 3,
+      "fila": 0,
+      "alt": "Sandalia color avellana de dos tiras anchas"
+    }
+  },
+  {
+    "id": "sandalias-2",
+    "categoria": "sandalias",
+    "nombre": "Slide negra",
+    "descripcion": "Sandalia negra de una sola tira.",
+    "precio": 29900,
+    "imagen": {
+      "archivo": "assets/img/calzado.png",
+      "columna": 3,
+      "fila": 1,
+      "alt": "Sandalia negra de una sola tira"
+    }
+  },
+  {
+    "id": "sandalias-3",
+    "categoria": "sandalias",
+    "nombre": "Sandalia de senderismo oliva",
+    "descripcion": "Sandalia verde oliva de tiras ajustables.",
+    "precio": 52900,
+    "imagen": {
+      "archivo": "assets/img/calzado.png",
+      "columna": 3,
+      "fila": 2,
+      "alt": "Sandalia verde oliva de tiras ajustables"
+    }
+  },
+  {
+    "id": "sandalias-4",
+    "categoria": "sandalias",
+    "nombre": "Plataforma crema",
+    "descripcion": "Sandalia color crema con suela de plataforma.",
+    "precio": 51900,
+    "imagen": {
+      "archivo": "assets/img/calzado.png",
+      "columna": 3,
+      "fila": 3,
+      "alt": "Sandalia color crema con suela de plataforma"
+    }
+  },
+  {
+    "id": "deportivos-1",
+    "categoria": "deportivos",
+    "nombre": "Running grafito",
+    "descripcion": "Zapatilla de running gris grafito con capellada de malla.",
+    "precio": 88900,
+    "imagen": {
+      "archivo": "assets/img/calzado.png",
+      "columna": 4,
+      "fila": 0,
+      "alt": "Zapatilla de running gris grafito con capellada de malla"
+    }
+  },
+  {
+    "id": "deportivos-2",
+    "categoria": "deportivos",
+    "nombre": "Running blanca",
+    "descripcion": "Zapatilla de running blanca con suela acolchada.",
+    "precio": 89900,
+    "imagen": {
+      "archivo": "assets/img/calzado.png",
+      "columna": 4,
+      "fila": 1,
+      "alt": "Zapatilla de running blanca con suela acolchada"
+    }
+  },
+  {
+    "id": "deportivos-3",
+    "categoria": "deportivos",
+    "nombre": "Training azul marino",
+    "descripcion": "Zapatilla azul marino para entrenamiento en gimnasio.",
+    "precio": 84900,
+    "imagen": {
+      "archivo": "assets/img/calzado.png",
+      "columna": 4,
+      "fila": 2,
+      "alt": "Zapatilla azul marino para entrenamiento en gimnasio"
+    }
+  },
+  {
+    "id": "deportivos-4",
+    "categoria": "deportivos",
+    "nombre": "Trail verde petróleo",
+    "descripcion": "Zapatilla verde petróleo con suela de tacos para senderos.",
+    "precio": 99900,
+    "imagen": {
+      "archivo": "assets/img/calzado.png",
+      "columna": 4,
+      "fila": 3,
+      "alt": "Zapatilla verde petróleo con suela de tacos para senderos"
+    }
+  }
+]
