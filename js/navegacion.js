@@ -1,3 +1,5 @@
+import { cerrarSesion, leerSesion } from './auth.js';
+
 const raiz = new URL('../', import.meta.url);
 const enlaces = [
   ['index.html', 'Inicio'],
@@ -33,6 +35,26 @@ for (const [ruta, texto] of enlaces) {
   item.append(enlace);
   lista.append(item);
 }
+const acceso = document.createElement('li');
+const urlLogin = new URL('pages/login.html', raiz);
+if (leerSesion()) {
+  const botonSalir = document.createElement('button');
+  botonSalir.type = 'button';
+  botonSalir.className = 'btn btn-outline-dark btn-sm';
+  botonSalir.textContent = 'Cerrar sesión';
+  botonSalir.addEventListener('click', () => {
+    cerrarSesion();
+    location.assign(urlLogin.href);
+  });
+  acceso.append(botonSalir);
+} else {
+  const enlaceLogin = document.createElement('a');
+  enlaceLogin.href = urlLogin.href;
+  enlaceLogin.textContent = 'Iniciar sesión';
+  if (location.pathname === urlLogin.pathname) enlaceLogin.setAttribute('aria-current', 'page');
+  acceso.append(enlaceLogin);
+}
+lista.append(acceso);
 nav.append(lista);
 document.querySelector('#encabezado').append(nav);
 
