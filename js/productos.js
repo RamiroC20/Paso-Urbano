@@ -1,8 +1,9 @@
+import { agregarProducto, moneda } from './carrito.js';
+
 const grilla = document.querySelector('#productos');
 const estado = document.querySelector('#estado-catalogo');
 const categoria = grilla.dataset.categoria;
 const raiz = new URL('../', import.meta.url);
-const moneda = new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'ARS' });
 
 const plantilla = document.createElement('template');
 plantilla.innerHTML = `
@@ -17,7 +18,7 @@ plantilla.innerHTML = `
         <output class="producto-unidades" aria-live="polite">1</output>
         <button type="button" class="btn btn-outline-dark" data-sumar>+</button>
       </div>
-      <button type="button" class="btn btn-dark" data-agregar disabled>Agregar al carrito</button>
+      <button type="button" class="btn btn-dark" data-agregar>Agregar al carrito</button>
     </div>
   </article>
 `;
@@ -51,6 +52,18 @@ function crearTarjeta(producto) {
 
   restar.addEventListener('click', () => cambiarCantidad(-1));
   sumar.addEventListener('click', () => cambiarCantidad(1));
+  tarjeta.querySelector('[data-agregar]').addEventListener('click', () => {
+    try {
+      if (!agregarProducto(producto, cantidad)) {
+        location.assign(new URL('pages/login.html?motivo=carrito', raiz).href);
+        return;
+      }
+      estado.textContent = `Agregaste ${cantidad} × ${producto.nombre} al carrito.`;
+      cambiarCantidad(1 - cantidad);
+    } catch {
+      estado.textContent = 'No se pudo agregar el producto. Volvé a intentarlo.';
+    }
+  });
   return tarjeta;
 }
 
@@ -65,7 +78,7 @@ async function cargarCatalogo() {
     const seleccion = productos.filter(producto => producto.categoria === categoria);
     grilla.replaceChildren(...seleccion.map(crearTarjeta));
     estado.textContent = seleccion.length
-      ? `${seleccion.length} productos. El carrito todavía no está disponible.`
+      ? `${seleccion.length} productos.`
       : 'No hay productos disponibles en esta categoría.';
   } catch {
     estado.textContent = 'No se pudo cargar el catálogo. Volvé a intentar recargando la página.';

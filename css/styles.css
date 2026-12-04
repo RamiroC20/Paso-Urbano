@@ -128,3 +128,40 @@ a:focus-visible { outline: 3px solid #a34b17; outline-offset: 4px; }
 .acceso { max-width: 32rem; margin-inline: auto; }
 .campo-error { color: #972d24; margin: .25rem 0 0; }
 .acceso input[aria-invalid="true"] { border-color: #972d24; }
+
+.carrito { max-width: 50rem; margin-inline: auto; }
+
+.carrito-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.carrito-total {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-block: 1rem;
+  font-size: 1.25rem;
+}
+
+.carrito-total[hidden] { display: none; }
+[aria-pressed="true"] { font-weight: 700; }
+
+[data-bs-theme="dark"] {
+  --verde: #dcece4;
+  --crema: #121d18;
+  --borde: #576e62;
+}
+
+[data-bs-theme="dark"] :is(header, footer, .portada) { background: #23392f; }
+[data-bs-theme="dark"] :is(.categorias a, .skip-link) { background: #273c32; }
+[data-bs-theme="dark"] .categorias a:hover { background: #314d3f; }
+[data-bs-theme="dark"] .btn-outline-dark {
+  --bs-btn-color: #e8efe9;
+  --bs-btn-border-color: #9cb3a7;
+}
+[data-bs-theme="dark"] .producto-unidades { border-color: #9cb3a7; }
+[data-bs-theme="dark"] .campo-error { color: #ffaaa0; }

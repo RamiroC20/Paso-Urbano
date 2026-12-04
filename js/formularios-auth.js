@@ -84,6 +84,9 @@ formulario.addEventListener('submit', async evento => {
   }
 });
 
-if (!esRegistro && new URLSearchParams(location.search).get('registro') === 'ok') {
+const parametros = new URLSearchParams(location.search);
+if (!esRegistro && parametros.get('registro') === 'ok') {
   estado.textContent = 'Tu cuenta de prueba está lista. Ya podés iniciar sesión.';
+} else if (!esRegistro && parametros.get('motivo') === 'carrito') {
+  estado.textContent = 'Iniciá sesión para usar el carrito.';
 }

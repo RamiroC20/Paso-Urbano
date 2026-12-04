@@ -1,3 +1,5 @@
+export const claveCarrito = 'paso-urbano.carrito';
+
 const claveCuentas = 'paso-urbano.cuentas';
 const claveSesion = 'paso-urbano.sesion';
 
@@ -10,6 +12,7 @@ export function leerSesion() {
 }
 
 export function cerrarSesion() {
+  sessionStorage.removeItem(claveCarrito);
   sessionStorage.removeItem(claveSesion);
 }
 
@@ -43,6 +46,7 @@ export async function registrarCuenta(perfil, contrasena) {
 export async function iniciarSesion(email, contrasena) {
   const cuenta = leerCuentas().find(cuenta => cuenta.email === email);
   if (!cuenta || await derivarClave(contrasena, cuenta.sal) !== cuenta.resumen) return false;
+  if (leerSesion()?.email !== cuenta.email) sessionStorage.removeItem(claveCarrito);
   sessionStorage.setItem(claveSesion, JSON.stringify({ email: cuenta.email, nombre: cuenta.nombre }));
   return true;
 }

@@ -12,7 +12,7 @@ Desde la raíz del proyecto, ejecutá `python -m http.server 8000` y abrí `http
 
 ## Estado
 
-La portada y las cinco páginas de categoría comparten la navegación y el pie de página. El catálogo incluye 20 productos ficticios que se cargan desde `data/productos.json` mediante `fetch`. Las fotos son generadas para este proyecto. El carrito y el enlace al sitio publicado se incorporarán en las próximas fases.
+La portada y las cinco páginas de categoría comparten la navegación y el pie de página. El catálogo incluye 20 productos ficticios que se cargan desde `data/productos.json` mediante `fetch`. Las fotos son generadas para este proyecto. El carrito calcula subtotales y total en pesos argentinos y se conserva durante la sesión activa. La preferencia de tema se conserva entre visitas en `localStorage`.
 
 ## Cuentas de prueba
 

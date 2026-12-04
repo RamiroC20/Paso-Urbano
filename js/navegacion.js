@@ -1,4 +1,6 @@
 import { cerrarSesion, leerSesion } from './auth.js';
+import { leerCarrito } from './carrito.js';
+import { prepararTema } from './preferencias.js';
 
 const raiz = new URL('../', import.meta.url);
 const enlaces = [
@@ -55,6 +57,36 @@ if (leerSesion()) {
   acceso.append(enlaceLogin);
 }
 lista.append(acceso);
+
+const itemCarrito = document.createElement('li');
+const enlaceCarrito = document.createElement('a');
+const urlCarrito = new URL('pages/carrito.html', raiz);
+enlaceCarrito.href = urlCarrito.href;
+enlaceCarrito.textContent = 'Carrito ';
+if (location.pathname === urlCarrito.pathname) enlaceCarrito.setAttribute('aria-current', 'page');
+const contador = document.createElement('span');
+contador.className = 'badge text-bg-secondary';
+enlaceCarrito.append(contador);
+itemCarrito.append(enlaceCarrito);
+lista.append(itemCarrito);
+
+function actualizarContador() {
+  const cantidad = leerCarrito().reduce((suma, item) => suma + item.cantidad, 0);
+  contador.textContent = String(cantidad);
+  enlaceCarrito.setAttribute('aria-label', `Carrito, ${cantidad} ${cantidad === 1 ? 'unidad' : 'unidades'}`);
+}
+actualizarContador();
+window.addEventListener('carrito:actualizado', actualizarContador);
+window.addEventListener('pageshow', actualizarContador);
+
+const itemTema = document.createElement('li');
+const botonTema = document.createElement('button');
+botonTema.type = 'button';
+botonTema.className = 'btn btn-outline-secondary btn-sm';
+botonTema.textContent = 'Tema oscuro';
+prepararTema(botonTema);
+itemTema.append(botonTema);
+lista.append(itemTema);
 nav.append(lista);
 document.querySelector('#encabezado').append(nav);
 
