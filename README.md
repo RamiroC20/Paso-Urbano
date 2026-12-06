@@ -2,13 +2,17 @@
 
 Proyecto de Aplicaciones Web I de Ramiro Esteban Cardona. La tienda está dedicada al calzado.
 
+## Sitio publicado
+
+[Paso Urbano en GitHub Pages](https://ramiroc20.github.io/Paso-Urbano/)
+
 ## Tecnologías
 
 HTML5, CSS (Flexbox y Grid), Bootstrap 5 y JavaScript.
 
 ## Ejecución local
 
-Desde la raíz del proyecto, ejecutá `python -m http.server 8000` y abrí `http://localhost:8000`.
+Abrí la carpeta del proyecto en Visual Studio Code y usá **Open with Live Server** sobre `index.html`. Si tenés Python instalado, también podés ejecutar `python -m http.server 8000` desde la raíz y abrir `http://localhost:8000`.
 
 ## Estado
 

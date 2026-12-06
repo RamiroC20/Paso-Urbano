@@ -215,7 +215,7 @@ footer { background: var(--superficie); border-top: 1px solid var(--borde); }
 .contenido-pie { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .6rem 1.2rem; padding-block: 1.5rem; color: var(--secundario); }
 
 @media (max-width: 767px) {
-  .navegacion .enlaces-tienda { order: 1; flex-basis: 100%; border-top: 1px solid var(--borde); }
+  .navegacion .enlaces-tienda { flex-basis: 100%; border-top: 1px solid var(--borde); }
   .portada { grid-template-columns: 1fr; }
   .portada img { height: auto; min-height: 0; aspect-ratio: 5 / 3; border-radius: 0 0 1.1rem 1.1rem; }
 }
