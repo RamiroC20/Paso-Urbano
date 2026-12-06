@@ -208,6 +208,17 @@ header {
   border-color: var(--borde);
 }
 #items-carrito { margin-bottom: 1rem; }
+
+[data-bs-theme="dark"] .carrito-item .btn-outline-danger {
+  --bs-btn-color: #ffaaa0;
+  --bs-btn-border-color: #ffaaa0;
+  --bs-btn-hover-color: #351411;
+  --bs-btn-hover-bg: #ffaaa0;
+  --bs-btn-hover-border-color: #ffaaa0;
+  --bs-btn-active-color: #351411;
+  --bs-btn-active-bg: #ff9589;
+  --bs-btn-active-border-color: #ff9589;
+}
 .carrito-total { display: flex; justify-content: space-between; gap: 1rem; margin-block: 1rem; font-size: 1.3rem; }
 .carrito-total[hidden] { display: none; }
 
