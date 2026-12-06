@@ -20,10 +20,17 @@ nav.setAttribute('aria-label', 'Navegación principal');
 const marca = document.createElement('a');
 marca.className = 'marca';
 marca.href = inicio.href;
-marca.textContent = 'Paso Urbano';
+const icono = document.createElement('span');
+icono.className = 'marca-icono';
+icono.setAttribute('aria-hidden', 'true');
+icono.textContent = '↗';
+marca.append(icono, 'Paso Urbano');
 nav.append(marca);
 
 const lista = document.createElement('ul');
+lista.className = 'enlaces-tienda';
+const acciones = document.createElement('ul');
+acciones.className = 'acciones-tienda';
 for (const [ruta, texto] of enlaces) {
   const item = document.createElement('li');
   const enlace = document.createElement('a');
@@ -42,7 +49,7 @@ const urlLogin = new URL('pages/login.html', raiz);
 if (leerSesion()) {
   const botonSalir = document.createElement('button');
   botonSalir.type = 'button';
-  botonSalir.className = 'btn btn-outline-dark btn-sm';
+  botonSalir.className = 'btn btn-outline-secondary btn-sm';
   botonSalir.textContent = 'Cerrar sesión';
   botonSalir.addEventListener('click', () => {
     cerrarSesion();
@@ -56,7 +63,7 @@ if (leerSesion()) {
   if (location.pathname === urlLogin.pathname) enlaceLogin.setAttribute('aria-current', 'page');
   acceso.append(enlaceLogin);
 }
-lista.append(acceso);
+acciones.append(acceso);
 
 const itemCarrito = document.createElement('li');
 const enlaceCarrito = document.createElement('a');
@@ -65,10 +72,10 @@ enlaceCarrito.href = urlCarrito.href;
 enlaceCarrito.textContent = 'Carrito ';
 if (location.pathname === urlCarrito.pathname) enlaceCarrito.setAttribute('aria-current', 'page');
 const contador = document.createElement('span');
-contador.className = 'badge text-bg-secondary';
+contador.className = 'badge';
 enlaceCarrito.append(contador);
 itemCarrito.append(enlaceCarrito);
-lista.append(itemCarrito);
+acciones.append(itemCarrito);
 
 function actualizarContador() {
   const cantidad = leerCarrito().reduce((suma, item) => suma + item.cantidad, 0);
@@ -86,11 +93,15 @@ botonTema.className = 'btn btn-outline-secondary btn-sm';
 botonTema.textContent = 'Tema oscuro';
 prepararTema(botonTema);
 itemTema.append(botonTema);
-lista.append(itemTema);
-nav.append(lista);
+acciones.append(itemTema);
+nav.append(lista, acciones);
 document.querySelector('#encabezado').append(nav);
 
 const pie = document.createElement('div');
 pie.className = 'container contenido-pie';
-pie.textContent = 'Paso Urbano · Proyecto de Aplicaciones Web I';
+const nombreTienda = document.createElement('strong');
+nombreTienda.textContent = 'Paso Urbano';
+const proyecto = document.createElement('span');
+proyecto.textContent = 'Proyecto de Aplicaciones Web I · Catálogo de demostración';
+pie.append(nombreTienda, proyecto);
 document.querySelector('#pie').append(pie);

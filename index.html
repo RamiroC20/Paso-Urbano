@@ -12,19 +12,47 @@
   <a class="visually-hidden-focusable skip-link" href="#contenido">Saltar al contenido</a>
   <header id="encabezado"></header>
   <main id="contenido" class="container" tabindex="-1">
-    <section class="portada">
-      <h1>Paso Urbano</h1>
-      <p>Encontrá calzado para todos los días, para entrenar y para salir.</p>
-      <a class="btn btn-light" href="#categorias">Explorar categorías</a>
+    <section class="portada" aria-labelledby="titulo-portada">
+      <div class="portada-texto">
+        <h1 id="titulo-portada">Calzado para tu ritmo</h1>
+        <p>Zapatillas, botas y zapatos para moverte todos los días.</p>
+        <a class="btn btn-destacado" href="#categorias">Explorar el catálogo</a>
+      </div>
+      <img src="assets/img/portada.png" alt="Zapatilla blanca con detalles verde lima sobre un pedestal oscuro" fetchpriority="high">
     </section>
     <section id="categorias" class="catalogo" aria-labelledby="titulo-categorias">
-      <h2 id="titulo-categorias">Categorías</h2>
+      <h2 id="titulo-categorias">Comprá por categoría</h2>
       <ul class="categorias">
-        <li><a href="pages/zapatillas.html">Zapatillas urbanas</a></li>
-        <li><a href="pages/zapatos.html">Zapatos</a></li>
-        <li><a href="pages/botas.html">Botas</a></li>
-        <li><a href="pages/sandalias.html">Sandalias</a></li>
-        <li><a href="pages/deportivos.html">Calzado deportivo</a></li>
+        <li>
+          <a href="pages/zapatillas.html">
+            <div class="producto-foto"><img src="assets/img/calzado.png" alt="Zapatilla blanca de suela baja" loading="lazy" style="left: 0%; top: 0"></div>
+            <span class="categoria-nombre">Zapatillas urbanas <span aria-hidden="true">↗</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="pages/zapatos.html">
+            <div class="producto-foto"><img src="assets/img/calzado.png" alt="Zapato Oxford negro" loading="lazy" style="left: -100%; top: 0"></div>
+            <span class="categoria-nombre">Zapatos <span aria-hidden="true">↗</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="pages/botas.html">
+            <div class="producto-foto"><img src="assets/img/calzado.png" alt="Bota Chelsea marrón" loading="lazy" style="left: -200%; top: 0"></div>
+            <span class="categoria-nombre">Botas <span aria-hidden="true">↗</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="pages/sandalias.html">
+            <div class="producto-foto"><img src="assets/img/calzado.png" alt="Sandalia avellana de dos tiras" loading="lazy" style="left: -300%; top: 0"></div>
+            <span class="categoria-nombre">Sandalias <span aria-hidden="true">↗</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="pages/deportivos.html">
+            <div class="producto-foto"><img src="assets/img/calzado.png" alt="Zapatilla de running gris grafito" loading="lazy" style="left: -400%; top: 0"></div>
+            <span class="categoria-nombre">Calzado deportivo <span aria-hidden="true">↗</span></span>
+          </a>
+        </li>
       </ul>
     </section>
   </main>

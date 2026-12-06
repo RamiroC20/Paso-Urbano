@@ -14,11 +14,11 @@ plantilla.innerHTML = `
       <p class="card-text"></p>
       <p class="producto-precio"></p>
       <div class="btn-group producto-cantidad" role="group">
-        <button type="button" class="btn btn-outline-dark" data-restar disabled>−</button>
+        <button type="button" class="btn btn-outline-secondary" data-restar disabled>−</button>
         <output class="producto-unidades" aria-live="polite">1</output>
-        <button type="button" class="btn btn-outline-dark" data-sumar>+</button>
+        <button type="button" class="btn btn-outline-secondary" data-sumar>+</button>
       </div>
-      <button type="button" class="btn btn-dark" data-agregar>Agregar al carrito</button>
+      <button type="button" class="btn btn-destacado" data-agregar>Agregar al carrito</button>
     </div>
   </article>
 `;
